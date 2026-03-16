@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Bem Vindas</title>
+
+<style>
+
+body{
+    background:#c79ad9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    flex-direction:column;
+}
+
+/* container */
+
+.container{
+    text-align:center;
+}
+
+/* letras */
+
+.letra{
+    display:inline-block;
+    padding:14px 20px;
+    margin:6px;
+    font-size:70px;
+    font-weight:bold;
+    text-shadow:2px 2px 4px rgba(0,0,0,0.25);
+}
+
+/* animação suave */
+
+@keyframes piscar{
+0%{opacity:1}
+50%{opacity:0.75}
+100%{opacity:1}
+}
+
+/* animações alternadas */
+
+.p1{animation:piscar 4s infinite}
+.p2{animation:piscar 4s infinite 0.5s}
+.p3{animation:piscar 4s infinite 1s}
+.p4{animation:piscar 4s infinite 1.5s}
+.p5{animation:piscar 4s infinite 2s}
+.p6{animation:piscar 4s infinite 2.5s}
+
+/* letras estilo recorte */
+
+.b{
+background:#fff176;
+font-family:Impact;
+transform:rotate(-8deg);
+border-radius:8px 2px 10px 3px;
+}
+
+.e{
+background:#f5e6c8;
+font-family:Courier New;
+transform:rotate(4deg);
+clip-path:polygon(0 10%, 95% 0, 100% 90%, 5% 100%);
+}
+
+.m{
+background:#ff7aa5;
+font-family:Verdana;
+transform:rotate(-3deg);
+border-radius:6px 12px 4px 10px;
+}
+
+.v{
+background:#ffd54f;
+font-family:Georgia;
+transform:rotate(-10deg);
+clip-path:polygon(5% 0, 100% 5%, 95% 95%, 0 90%);
+}
+
+.i{
+background:#ffc1e3;
+font-family:Trebuchet MS;
+transform:rotate(6deg);
+border-radius:10px 3px 12px 4px;
+}
+
+.n{
+background:#fff176;
+font-family:Tahoma;
+transform:rotate(-5deg);
+clip-path:polygon(0 0, 100% 10%, 90% 100%, 10% 90%);
+}
+
+.d{
+background:#ff7aa5;
+font-family:Arial Black;
+transform:rotate(3deg);
+border-radius:8px 4px 12px 6px;
+}
+
+.a{
+background:#2e3a59;
+color:white;
+font-family:Impact;
+transform:rotate(-6deg);
+clip-path:polygon(0 5%, 95% 0, 100% 95%, 5% 100%);
+}
+
+.s{
+background:#ffc1e3;
+font-family:Comic Sans MS;
+transform:rotate(5deg);
+border-radius:10px;
+}
+
+/* texto da aula */
+
+.aula{
+margin-top:40px;
+font-size:40px;
+font-family:Arial;
+font-weight:bold;
+color:#2e2e2e;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div>
+<span class="letra b p1">B</span>
+<span class="letra e p2">E</span>
+<span class="letra m p3">M</span>
+</div>
+
+<div>
+<span class="letra v p2">V</span>
+<span class="letra i p3">I</span>
+<span class="letra n p4">N</span>
+<span class="letra d p5">D</span>
+<span class="letra a p6">A</span>
+<span class="letra s p1">S</span>
+</div>
+
+</div>
+
+<div class="aula">
+4° Aula
+</div>
+
+</body>
+</html>
